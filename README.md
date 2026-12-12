@@ -231,6 +231,10 @@ View repositories ↗
   <img src="https://img.shields.io/badge/CODEFORGE_2K25-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
   <img src="https://img.shields.io/badge/Inter--Collegiate_·_53%2B_teams-1st_Place-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
 </div>
+<div align="center">
+  <img src="https://img.shields.io/badge/QUANTUM-QUEST-2.0-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
+  <img src="https://img.shields.io/badge/National-Level·_53%2B_teams-2nd_Place-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
+</div>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1500&color=FFD700&background=00000000&center=true&width=400&lines=3+entered+%C2%B7+3+won+%C2%B7+0+losses" />
