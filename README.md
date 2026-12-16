@@ -38,231 +38,37 @@
 <p align="center"><sub>a snake eats through my real commit graph, refreshed every 12h by a GitHub Action</sub></p>
 
 <br/>
-
-## 🛰️ Payload — Experience
-
-> `Software Developer Intern — Full-Stack & AI`
-> `Healthrytrix Healthtech Solutions` · Bengaluru · 2026
->
-> Built and integrated production voice-assessment workflows across
-> **Next.js/React + FastAPI + PostgreSQL**, including speech input,
-> assessment processing, persistence and backend API integration.
-
-<br/>
-
-## 🪐 Mission Control — Projects
-
 <div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
 
-**DENTRA — DentalVision AI**
-YOLOv8 Llama-3 React Node.js MongoDB
+<img src="assets/hero.svg" width="100%" alt="Faizan Khan, full-stack engineer and AI/ML builder"/>
 
-End-to-end AI diagnostic pipeline. Upload a dental X-ray — get cavity detection, LLM treatment reasoning, and a patient-ready report in seconds. Built in 24 hours at JSS Navotthana 2.0.
-
-🏆 **1st Place · National · 70+ teams**
-
-</td>
-<td width="50%" valign="top">
-
-**SigmaGPT**
-Gemini 2.5 Stripe React 19 JWT ImageKit
-
-Production AI image-generation SaaS. Credit-based billing, Stripe payment processing, CDN-optimised delivery. 100+ transactions/month · 50+ concurrent users · 45% faster load.
-
-</td>
-</tr>
-<tr>
-  <td width="50%" valign="top">
-    
-  **CodeForge AI — Intelligent Code Analyzer**
-    
-LLMs AST Parsing React Node.js MongoDB
-
-AI-powered code review platform that performs static analysis,
-security vulnerability detection, complexity scoring, and
-LLM-generated optimization suggestions. Supports multi-language
-repositories with instant feedback and automated reporting.
-
-🏆 **1st Place · CODEFORGE 2K25 · 53+ teams**
-</td>
-<td width="50%" valign="top">
-
-**Stock Trading Platform**
-React Node.js MongoDB Atlas Express
-
-Real-time fintech dashboard. Sub-100ms response times, P&L analytics, order management for 100+ concurrent positions. Optimised Atlas schema, environment-based CI/CD config.
-
-</td>
-</tr>
-</table>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8B6CFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faizan-khan-57092832a)
+[![Email](https://img.shields.io/badge/Email-FF6FB5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fk6307672466@email.com)
 
 </div>
 
-<br/>
+## Experience
+<img src="assets/experience.svg" width="100%" alt="Software Developer Intern, Full-Stack and AI, Healthrytrix Healthtech Solutions, 2026: production voice-assessment workflows with Next.js, FastAPI and PostgreSQL"/>
 
-<details>
-<summary><b>🛰️ More systems in orbit — 5 additional projects</b></summary>
-
-<br/>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-
-
-
-<h3>📈 Stock Trading</h3>
-
-<b>Real-time Fintech Dashboard</b>
-
-<p>
-Trading dashboard with live market
-data, P&L tracking and analytics.
+## Projects
+<p align="center">
+<a href="https://github.com/FaizanKhan2910?tab=repositories"><img src="assets/dentra.svg" width="49%" alt="DENTRA: Upload a dental X-ray and get cavity detection, LLM treatment reasoning and a patient-ready report in seconds. 1st place, national, 70+ teams"/></a> <a href="https://github.com/FaizanKhan2910?tab=repositories"><img src="assets/codeforge.svg" width="49%" alt="CodeForge AI: Static analysis, security checks, complexity scoring and LLM-written optimisation suggestions. 1st place, CODEFORGE 2K25"/></a>
+<a href="https://github.com/FaizanKhan2910?tab=repositories"><img src="assets/sigmagpt.svg" width="49%" alt="SigmaGPT: Credit billing with Stripe and CDN delivery. 100+ transactions a month, 50+ concurrent users, 45% faster load. Production SaaS"/></a> <a href="https://github.com/FaizanKhan2910?tab=repositories"><img src="assets/trading.svg" width="49%" alt="Stock Trading Platform: P&L analytics and order management for 100+ concurrent positions, with sub-100ms response times. Sub-100ms responses"/></a>
 </p>
 
-<p>
-<code>React</code>
-<code>Node.js</code>
-<code>WebSockets</code>
-</p>
+Also built: Wanderlust (travel booking), a 3D developer portfolio. [All repositories](https://github.com/FaizanKhan2910?tab=repositories)
 
-<p>⚡ Sub-100ms updates</p>
+## Trajectory
+<img src="assets/wins.svg" width="100%" alt="1st place at JSS Navotthana 2.0, Hackatronics 2.0 and CODEFORGE 2K25; 1st runner-up at Quantum Quest 2.0 among 100+ teams"/>
 
-<a href="YOUR_STOCK_REPO">💻 Source ↗</a>
+## Tech stack
+<img src="assets/stack.svg" width="100%" alt="Languages: JavaScript, TypeScript, Java, Python; Frontend: React, Next.js, Tailwind, Framer Motion, Three.js; Backend: Node.js, Express, FastAPI, WebSockets, JWT, Stripe; AI / ML: YOLOv8, Llama 3, Gemini API, Groq, RAG, Tool calling, MCP; Data & DevOps: MongoDB, PostgreSQL, Docker, Kubernetes, GitHub Actions"/>
 
-</td>
-
-<td width="33%" valign="top">
-
-
-
-<h3>✈️ Wanderlust</h3>
-
-<b>Travel Booking Platform</b>
-
-<p>
-Full-stack Airbnb-style travel
-listing and booking platform.
-</p>
-
-<p>
-<code>Node.js</code>
-<code>Express</code>
-<code>MongoDB</code>
-</p>
-
-<a href="YOUR_WANDERLUST_REPO">💻 Source ↗</a>
-
-</td>
-
-<td width="33%" valign="top">
-
-<h3>🤖 Portfolio</h3>
-
-<b>3D Interactive Developer Portfolio</b>
-
-<p>
-Immersive portfolio experience
-with animated 3D interactions.
-</p>
-
-<p>
-<code>Next.js</code>
-<code>Three.js</code>
-</p>
-
-<a href="YOUR_PORTFOLIO_DEMO">🚀 Live ↗</a>
-
-</td>
-
-<td width="33%" valign="top">
-
-<h3>🔬 More experiments</h3>
-
-<b>AI + Full-Stack Lab</b>
-
-<p>
-Ongoing experiments across
-AI, systems and web engineering.
-</p>
-
-<p>
-<code>AI</code>
-<code>Web</code>
-<code>Systems</code>
-</p>
-
-<a href="https://github.com/FaizanKhan2910?tab=repositories">
-View repositories ↗
-</a>
-
-</td>
-</tr>
-</table>
-
-</details>
-
-<br/>
-
+## Contributions
 <div align="center">
-
-<sub>
-⚡ 9 shipped systems · AI/ML · Full-Stack · Systems · FinTech
-</sub>
-
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
+<img src="https://streak-stats.demolab.com/?user=FaizanKhan2910&hide_border=true&background=0B0F2B&ring=8B6CFF&fire=FF6FB5&currStreakLabel=4FE3D1&sideLabels=B9B4D9&currStreakNum=F4F2FF&sideNums=F4F2FF&dates=B9B4D9" alt="GitHub streak"/>
 </div>
-<br/>
-
-## 🌠 Trajectory — Hackathon Wins
-
-<div align="center">
-  <img src="https://img.shields.io/badge/JSS_NAVOTTHANA_2.0-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/National_·_70%2B_teams-1st_Place-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
-</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/HACKATRONICS_2.0-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/Inter--Collegiate_·_53%2B_teams-1st_Place-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
-</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/CODEFORGE_2K25-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/Inter--Collegiate_·_53%2B_teams-1st_Place-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
-</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/QUANTUM-QUEST-2.0-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/National-Level·_53%2B_teams-2nd_Place-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1500&color=FFD700&background=00000000&center=true&width=400&lines=3+entered+%C2%B7+3+won+%C2%B7+0+losses" />
-</div>
-
-<br/>
-
-## ⚙️ Systems — Tech Stack
-
-<div align="center">
-
-![JS](https://img.shields.io/badge/JavaScript-12122b?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TS](https://img.shields.io/badge/TypeScript-12122b?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Java](https://img.shields.io/badge/Java-12122b?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![React](https://img.shields.io/badge/React-12122b?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next](https://img.shields.io/badge/Next.js-12122b?style=for-the-badge&logo=nextdotjs&logoColor=EAF2FF)
-![Tailwind](https://img.shields.io/badge/Tailwind-12122b?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Node](https://img.shields.io/badge/Node.js-12122b?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-12122b?style=for-the-badge&logo=express&logoColor=EAF2FF)
-![FastAPI](https://img.shields.io/badge/FastAPI-12122b?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Mongo](https://img.shields.io/badge/MongoDB-12122b?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Postgres](https://img.shields.io/badge/PostgreSQL-12122b?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Docker](https://img.shields.io/badge/Docker-12122b?style=for-the-badge&logo=docker&logoColor=2496ED)
-![GHA](https://img.shields.io/badge/GitHub_Actions-12122b?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-
-</div>
-
-<br/>
 
 ## 📊 Telemetry — Streak
 
