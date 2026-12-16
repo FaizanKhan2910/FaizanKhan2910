@@ -40,7 +40,6 @@
 <br/>
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Faizan Khan, full-stack engineer and AI/ML builder"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-8B6CFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faizan-khan-57092832a)
 [![Email](https://img.shields.io/badge/Email-FF6FB5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fk6307672466@email.com)
