@@ -233,7 +233,7 @@ View repositories ↗
 </div>
 <div align="center">
   <img src="https://img.shields.io/badge/QUANTUM-QUEST-2.0-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/National-Level·_53%2B_teams-2nd_Place-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
+  <img src="https://img.shields.io/badge/National-Level·_100+%2B_teams-1st-Runner-Up-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
 </div>
 
 <div align="center">
