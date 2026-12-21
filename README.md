@@ -240,26 +240,58 @@ View repositories ↗
 
 
 <br/>
-
 ## ⚙️ Systems — Tech Stack
 
-<div align="center">
+\<div align="center">
 
-![JS](https://img.shields.io/badge/JavaScript-12122b?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TS](https://img.shields.io/badge/TypeScript-12122b?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Java](https://img.shields.io/badge/Java-12122b?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![React](https://img.shields.io/badge/React-12122b?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next](https://img.shields.io/badge/Next.js-12122b?style=for-the-badge&logo=nextdotjs&logoColor=EAF2FF)
-![Tailwind](https://img.shields.io/badge/Tailwind-12122b?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Node](https://img.shields.io/badge/Node.js-12122b?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-12122b?style=for-the-badge&logo=express&logoColor=EAF2FF)
-![FastAPI](https://img.shields.io/badge/FastAPI-12122b?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Mongo](https://img.shields.io/badge/MongoDB-12122b?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Postgres](https://img.shields.io/badge/PostgreSQL-12122b?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Docker](https://img.shields.io/badge/Docker-12122b?style=for-the-badge&logo=docker&logoColor=2496ED)
-![GHA](https://img.shields.io/badge/GitHub_Actions-12122b?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+### 💻 Languages & Core Engineering
 
-</div>
+\<img src="[https://img.shields.io/badge/Java-12122b?style=for-the-badge&logo=openjdk&logoColor=ED8B00](https://img.shields.io/badge/Java-12122b?style=for-the-badge\&logo=openjdk\&logoColor=ED8B00)" />
+\<img src="[https://img.shields.io/badge/JavaScript-12122b?style=for-the-badge&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-12122b?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)" />
+\<img src="[https://img.shields.io/badge/TypeScript-12122b?style=for-the-badge&logo=typescript&logoColor=3178C6](https://img.shields.io/badge/TypeScript-12122b?style=for-the-badge\&logo=typescript\&logoColor=3178C6)" />
+\<img src="[https://img.shields.io/badge/Python-12122b?style=for-the-badge&logo=python&logoColor=3776AB](https://img.shields.io/badge/Python-12122b?style=for-the-badge\&logo=python\&logoColor=3776AB)" />
+\<img src="[https://img.shields.io/badge/SQL-12122b?style=for-the-badge&logo=postgresql&logoColor=4169E1](https://img.shields.io/badge/SQL-12122b?style=for-the-badge\&logo=postgresql\&logoColor=4169E1)" />
+\<img src="[https://img.shields.io/badge/Bash-12122b?style=for-the-badge&logo=gnubash&logoColor=4EAA25](https://img.shields.io/badge/Bash-12122b?style=for-the-badge\&logo=gnubash\&logoColor=4EAA25)" />
+
+### 🎨 Frontend & UI Engineering
+
+\<img src="[https://img.shields.io/badge/React-12122b?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-12122b?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
+\<img src="[https://img.shields.io/badge/Next.js-12122b?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF](https://img.shields.io/badge/Next.js-12122b?style=for-the-badge\&logo=nextdotjs\&logoColor=FFFFFF)" />
+\<img src="[https://img.shields.io/badge/Tailwind_CSS-12122b?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4](https://img.shields.io/badge/Tailwind_CSS-12122b?style=for-the-badge\&logo=tailwindcss\&logoColor=06B6D4)" />
+\<img src="[https://img.shields.io/badge/HTML5-12122b?style=for-the-badge&logo=html5&logoColor=E34F26](https://img.shields.io/badge/HTML5-12122b?style=for-the-badge\&logo=html5\&logoColor=E34F26)" />
+\<img src="[https://img.shields.io/badge/CSS3-12122b?style=for-the-badge&logo=css3&logoColor=1572B6](https://img.shields.io/badge/CSS3-12122b?style=for-the-badge\&logo=css3\&logoColor=1572B6)" />
+\<img src="[https://img.shields.io/badge/Three.js-12122b?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF](https://img.shields.io/badge/Three.js-12122b?style=for-the-badge\&logo=threedotjs\&logoColor=FFFFFF)" />
+\<img src="[https://img.shields.io/badge/Framer_Motion-12122b?style=for-the-badge&logo=framer&logoColor=0055FF](https://img.shields.io/badge/Framer_Motion-12122b?style=for-the-badge\&logo=framer\&logoColor=0055FF)" />
+
+### ⚡ Backend & API Engineering
+
+\<img src="[https://img.shields.io/badge/Node.js-12122b?style=for-the-badge&logo=nodedotjs&logoColor=339933](https://img.shields.io/badge/Node.js-12122b?style=for-the-badge\&logo=nodedotjs\&logoColor=339933)" /> \<img src="[https://img.shields.io/badge/Express.js-12122b?style=for-the-badge&logo=express&logoColor=FFFFFF](https://img.shields.io/badge/Express.js-12122b?style=for-the-badge\&logo=express\&logoColor=FFFFFF)" /> \<img src="[https://img.shields.io/badge/FastAPI-12122b?style=for-the-badge&logo=fastapi&logoColor=009688](https://img.shields.io/badge/FastAPI-12122b?style=for-the-badge\&logo=fastapi\&logoColor=009688)" /> \<img src="[https://img.shields.io/badge/REST_APIs-12122b?style=for-the-badge&logo=fastapi&logoColor=009688](https://img.shields.io/badge/REST_APIs-12122b?style=for-the-badge\&logo=fastapi\&logoColor=009688)" /> \<img src="[https://img.shields.io/badge/Prisma-12122b?style=for-the-badge&logo=prisma&logoColor=FFFFFF](https://img.shields.io/badge/Prisma-12122b?style=for-the-badge\&logo=prisma\&logoColor=FFFFFF)" />
+
+### 🤖 AI / ML & LLM Engineering
+
+\<img src="[https://img.shields.io/badge/LangChain-12122b?style=for-the-badge&logo=chainlink&logoColor=1C8D73](https://img.shields.io/badge/LangChain-12122b?style=for-the-badge\&logo=chainlink\&logoColor=1C8D73)" /> \<img src="[https://img.shields.io/badge/LangGraph-12122b?style=for-the-badge&logo=langchain&logoColor=FFFFFF](https://img.shields.io/badge/LangGraph-12122b?style=for-the-badge\&logo=langchain\&logoColor=FFFFFF)" /> \<img src="[https://img.shields.io/badge/OpenAI_API-12122b?style=for-the-badge&logo=openai&logoColor=FFFFFF](https://img.shields.io/badge/OpenAI_API-12122b?style=for-the-badge\&logo=openai\&logoColor=FFFFFF)" /> \<img src="[https://img.shields.io/badge/RAG_Systems-12122b?style=for-the-badge&logo=databricks&logoColor=FF3621](https://img.shields.io/badge/RAG_Systems-12122b?style=for-the-badge\&logo=databricks\&logoColor=FF3621)" /> \<img src="[https://img.shields.io/badge/LLM_Agents-12122b?style=for-the-badge&logo=probot&logoColor=FFFFFF](https://img.shields.io/badge/LLM_Agents-12122b?style=for-the-badge\&logo=probot\&logoColor=FFFFFF)" /> \<img src="[https://img.shields.io/badge/Function_Calling-12122b?style=for-the-badge&logo=openai&logoColor=FFFFFF](https://img.shields.io/badge/Function_Calling-12122b?style=for-the-badge\&logo=openai\&logoColor=FFFFFF)" /> \<img src="[https://img.shields.io/badge/MCP-12122b?style=for-the-badge&logo=anthropic&logoColor=D4A574](https://img.shields.io/badge/MCP-12122b?style=for-the-badge\&logo=anthropic\&logoColor=D4A574)" /> \<img src="[https://img.shields.io/badge/Model_Context_Protocol-12122b?style=for-the-badge&logoColor=D4A574](https://img.shields.io/badge/Model_Context_Protocol-12122b?style=for-the-badge\&logoColor=D4A574)" /> \<img src="[https://img.shields.io/badge/YOLO-12122b?style=for-the-badge&logo=ultralytics&logoColor=00FFFF](https://img.shields.io/badge/YOLO-12122b?style=for-the-badge\&logo=ultralytics\&logoColor=00FFFF)" />
+
+### 🗄️ Databases, GIS & Geospatial Engineering
+
+\<img src="[https://img.shields.io/badge/MongoDB-12122b?style=for-the-badge&logo=mongodb&logoColor=47A248](https://img.shields.io/badge/MongoDB-12122b?style=for-the-badge\&logo=mongodb\&logoColor=47A248)" />
+\<img src="[https://img.shields.io/badge/PostgreSQL-12122b?style=for-the-badge&logo=postgresql&logoColor=4169E1](https://img.shields.io/badge/PostgreSQL-12122b?style=for-the-badge\&logo=postgresql\&logoColor=4169E1)" />
+\<img src="[https://img.shields.io/badge/PostGIS-12122b?style=for-the-badge&logo=postgresql&logoColor=FFFFFF](https://img.shields.io/badge/PostGIS-12122b?style=for-the-badge\&logo=postgresql\&logoColor=FFFFFF)" />
+\<img src="[https://img.shields.io/badge/Redis-12122b?style=for-the-badge&logo=redis&logoColor=DC382D](https://img.shields.io/badge/Redis-12122b?style=for-the-badge\&logo=redis\&logoColor=DC382D)" />
+\<img src="[https://img.shields.io/badge/Leaflet.js-12122b?style=for-the-badge&logo=leaflet&logoColor=199900](https://img.shields.io/badge/Leaflet.js-12122b?style=for-the-badge\&logo=leaflet\&logoColor=199900)" />
+\<img src="[https://img.shields.io/badge/Turf.js-12122b?style=for-the-badge&logoColor=FFFFFF](https://img.shields.io/badge/Turf.js-12122b?style=for-the-badge\&logoColor=FFFFFF)" />
+
+### ☁️ Cloud, DevOps & Infrastructure
+
+\<img src="[https://img.shields.io/badge/Docker-12122b?style=for-the-badge&logo=docker&logoColor=2496ED](https://img.shields.io/badge/Docker-12122b?style=for-the-badge\&logo=docker\&logoColor=2496ED)" />
+\<img src="[https://img.shields.io/badge/Kubernetes-12122b?style=for-the-badge&logo=kubernetes&logoColor=326CE5](https://img.shields.io/badge/Kubernetes-12122b?style=for-the-badge\&logo=kubernetes\&logoColor=326CE5)" />
+\<img src="[https://img.shields.io/badge/Git-12122b?style=for-the-badge&logo=git&logoColor=F05032](https://img.shields.io/badge/Git-12122b?style=for-the-badge\&logo=git\&logoColor=F05032)" />
+\<img src="[https://img.shields.io/badge/GitHub-12122b?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GitHub-12122b?style=for-the-badge\&logo=github\&logoColor=FFFFFF)" />
+\<img src="[https://img.shields.io/badge/GitHub_Actions-12122b?style=for-the-badge&logo=githubactions&logoColor=2088FF](https://img.shields.io/badge/GitHub_Actions-12122b?style=for-the-badge\&logo=githubactions\&logoColor=2088FF)" />
+\<img src="[https://img.shields.io/badge/Linux-12122b?style=for-the-badge&logo=linux&logoColor=FCC624](https://img.shields.io/badge/Linux-12122b?style=for-the-badge\&logo=linux\&logoColor=FCC624)" />
+\<img src="[https://img.shields.io/badge/Vercel-12122b?style=for-the-badge&logo=vercel&logoColor=FFFFFF](https://img.shields.io/badge/Vercel-12122b?style=for-the-badge\&logo=vercel\&logoColor=FFFFFF)" />
+
+\</div>
+
 
 <br/>
 
