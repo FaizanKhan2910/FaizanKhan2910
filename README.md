@@ -4,6 +4,8 @@
 <br/>
 
 <div align="center">
+  <a href="https://portfolio-chi-roan-60.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-12122b?style=flat-square&logo=vercel&logoColor=C792FF" alt="Portfolio"/></a>
+  <a href="https://leetcode.com/u/Faizan__Khan2910/"><img src="https://img.shields.io/badge/LEETCODE-12122b?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"/></a>
   <a href="https://linkedin.com/in/faizan-khan-57092832a"><img src="https://img.shields.io/badge/LINKEDIN-12122b?style=flat-square&logo=linkedin&logoColor=8FD9FF" alt="LinkedIn"/></a>
   <a href="mailto:fk6307672466@email.com"><img src="https://img.shields.io/badge/EMAIL-12122b?style=flat-square&logo=gmail&logoColor=FFD700" alt="Email"/></a>
   <a href="https://github.com/FaizanKhan2910"><img src="https://img.shields.io/badge/GITHUB-12122b?style=flat-square&logo=github&logoColor=EAF2FF" alt="GitHub"/></a>
