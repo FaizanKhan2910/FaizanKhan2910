@@ -50,191 +50,40 @@
 
 ## 🪐 Mission Control — Projects
 
-<div align="center">
 <table>
 <tr>
-<td width="50%" valign="top">
-
-**DENTRA — DentalVision AI**
-YOLOv8 Llama-3 React Node.js MongoDB
-
-End-to-end AI diagnostic pipeline. Upload a dental X-ray — get cavity detection, LLM treatment reasoning, and a patient-ready report in seconds. Built in 24 hours at JSS Navotthana 2.0.
-
-🏆 **1st Place · National · 70+ teams**
-
+<td width="50%" align="center">
+<a href="https://trace-kunal-kushwaha.vercel.app/"><img src="assets/trace.svg" width="100%" alt="TRACE-DSA"/></a><br/>
+<a href="https://trace-kunal-kushwaha.vercel.app/">🚀 Live</a> · <a href="https://github.com/FaizanKhan2910/TRACE-DSA">💻 GitHub</a>
 </td>
-<td width="50%" valign="top">
-
-**SigmaGPT**
-Gemini 2.5 Stripe React 19 JWT ImageKit
-
-Production AI image-generation SaaS. Credit-based billing, Stripe payment processing, CDN-optimised delivery. 100+ transactions/month · 50+ concurrent users · 45% faster load.
-
+<td width="50%" align="center">
+<a href="https://dentra-ai.vercel.app/"><img src="assets/dentra.svg" width="100%" alt="Dentra"/></a><br/>
+<a href="https://dentra-ai.vercel.app/">🚀 Live</a> · <a href="https://github.com/FaizanKhan2910/DENTRA_AI">💻 GitHub</a>
 </td>
 </tr>
 <tr>
-  <td width="50%" valign="top">
-    
-  **CodeForge AI — Intelligent Code Analyzer**
-    
-LLMs AST Parsing React Node.js MongoDB
-
-AI-powered code review platform that performs static analysis,
-security vulnerability detection, complexity scoring, and
-LLM-generated optimization suggestions. Supports multi-language
-repositories with instant feedback and automated reporting.
-
-🏆 **1st Place · CODEFORGE 2K25 · 53+ teams**
+<td width="50%" align="center">
+<a href="https://sigmagpt-1-ewdw.onrender.com"><img src="assets/sigmagpt.svg" width="100%" alt="SigmaGPT"/></a><br/>
+<a href="https://sigmagpt-1-ewdw.onrender.com">🚀 Live</a> · <a href="https://github.com/FaizanKhan2910/SigmaGPT">💻 GitHub</a>
 </td>
-<td width="50%" valign="top">
-
-**Stock Trading Platform**
-React Node.js MongoDB Atlas Express
-
-Real-time fintech dashboard. Sub-100ms response times, P&L analytics, order management for 100+ concurrent positions. Optimised Atlas schema, environment-based CI/CD config.
-
+<td width="50%" align="center">
+<a href="https://code-jss-1.onrender.com"><img src="assets/analyser.svg" width="100%" alt="AI Code Analyser"/></a><br/>
+<a href="https://code-jss-1.onrender.com">🚀 Live</a> · <a href="https://github.com/FaizanKhan2910/AI_CODE_ANALYZER">💻 GitHub</a>
 </td>
 </tr>
 </table>
 
-</div>
+<p align="center">
+More: <b>Nexus Authentication</b> (<a href="https://code-jss.vercel.app">live</a> · <a href="https://github.com/FaizanKhan2910/NEXUS_AUTHENTICATION">code</a>)
+&nbsp;|&nbsp; <b>Wanderlust</b> (<a href="https://wanderlust-2-zhfl.onrender.com">live</a> · <a href="https://github.com/FaizanKhan2910/Wanderlust">code</a>)
+&nbsp;|&nbsp; <a href="https://portfolio-chi-roan-60.vercel.app/">Portfolio</a>
+</p>
 
 <br/>
 
-<details>
-<summary><b>🛰️ More systems in orbit — 5 additional projects</b></summary>
+## 🌠 Trajectory — Hackathons
 
-<br/>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-
-
-
-<h3>📈 Stock Trading</h3>
-
-<b>Real-time Fintech Dashboard</b>
-
-<p>
-Trading dashboard with live market
-data, P&L tracking and analytics.
-</p>
-
-<p>
-<code>React</code>
-<code>Node.js</code>
-<code>WebSockets</code>
-</p>
-
-<p>⚡ Sub-100ms updates</p>
-
-<a href="YOUR_STOCK_REPO">💻 Source ↗</a>
-
-</td>
-
-<td width="33%" valign="top">
-
-
-
-<h3>✈️ Wanderlust</h3>
-
-<b>Travel Booking Platform</b>
-
-<p>
-Full-stack Airbnb-style travel
-listing and booking platform.
-</p>
-
-<p>
-<code>Node.js</code>
-<code>Express</code>
-<code>MongoDB</code>
-</p>
-
-<a href="YOUR_WANDERLUST_REPO">💻 Source ↗</a>
-
-</td>
-
-<td width="33%" valign="top">
-
-<h3>🤖 Portfolio</h3>
-
-<b>3D Interactive Developer Portfolio</b>
-
-<p>
-Immersive portfolio experience
-with animated 3D interactions.
-</p>
-
-<p>
-<code>Next.js</code>
-<code>Three.js</code>
-</p>
-
-<a href="YOUR_PORTFOLIO_DEMO">🚀 Live ↗</a>
-
-</td>
-
-<td width="33%" valign="top">
-
-<h3>🔬 More experiments</h3>
-
-<b>AI + Full-Stack Lab</b>
-
-<p>
-Ongoing experiments across
-AI, systems and web engineering.
-</p>
-
-<p>
-<code>AI</code>
-<code>Web</code>
-<code>Systems</code>
-</p>
-
-<a href="https://github.com/FaizanKhan2910?tab=repositories">
-View repositories ↗
-</a>
-
-</td>
-</tr>
-</table>
-
-</details>
-
-<br/>
-
-<div align="center">
-
-<sub>
-⚡ 9 shipped systems · AI/ML · Full-Stack · Systems · FinTech
-</sub>
-
-</div>
-<br/>
-
-## 🌠 Trajectory — Hackathon Wins
-
-<div align="center">
-  <img src="https://img.shields.io/badge/JSS_NAVOTTHANA_2.0-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/National_·_70%2B_teams-1st_Place-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
-</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/HACKATRONICS_2.0-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/Inter--Collegiate_·_53%2B_teams-1st_Place-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
-</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/CODEFORGE_2K25-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/Inter--Collegiate_·_53%2B_teams-1st_Place-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
-</div>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/QUANTUM_QUEST_2.0-12122b?style=for-the-badge&logo=trophy&logoColor=FFD700" />
-  <img src="https://img.shields.io/badge/National_Level_._100%2B_Teams-1st%20Runner%20Up-1b1b45?style=for-the-badge&logoColor=8FD9FF" />
-</div>
-
+<img src="assets/trajectory.svg" width="100%" alt="1st prize at JSS Navotthana 2.0, HackaTronics 2.0 and CodeForge 2K25; 1st runner-up at Quantum Quest 2.0"/>
 ## ⚙️ Systems — Tech Stack
 
 <div align="center">
