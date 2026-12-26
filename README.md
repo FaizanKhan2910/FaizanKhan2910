@@ -30,14 +30,12 @@
 
 <br/>
 
-## 📡 Live Feed — Contribution Chart
+## 🚀 Live Feed — Contribution Defense
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/FaizanKhan2910/FaizanKhan2910/output/github-contribution-grid-snake-dark.svg" width="100%" alt="contribution snake"/>
-</div>
-<p align="center"><sub>a snake eats through my real commit graph, refreshed every 12h by a GitHub Action</sub></p>
-
-<br/>
+<p align="center">
+  <img src="./game.gif" alt="Space shooter on my contribution graph" width="100%" />
+</p>
+<p align="center">my commit graph under attack, refreshed every 12h by a GitHub Action</p>
 
 ## 🛰️ Payload — Experience
 
