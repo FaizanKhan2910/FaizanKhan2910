@@ -152,11 +152,9 @@ More: <b>Nexus Authentication</b> (<a href="https://code-jss.vercel.app">live</a
 <br/>
 
 
-## 📊 Telemetry — Streak
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FaizanKhan2910&hide_border=true&theme=tokyonight" />
-</div>
+<p align="center">
+  <img src="./assets/city.svg" width="100%" alt="3D city of my GitHub contributions" />
+</p>
 
 <br/>
 
