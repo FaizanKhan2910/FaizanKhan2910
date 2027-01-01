@@ -161,7 +161,7 @@ More: <b>Nexus Authentication</b> (<a href="https://code-jss.vercel.app">live</a
 <p align="center">
   <a href="https://raw.githubusercontent.com/FaizanKhan2910/FaizanKhan2910/main/assets/city.svg" target="_blank" rel="noopener noreferrer">↗ Open interactive contribution city</a>
   <br/>
-  <sub>GitHub displays README images as static previews. Open the SVG itself, then hover any day tile to see its weekday, date, and contribution count.</sub>
+  <sub>Open the SVG itself in a new tab. Hover any painted building face to see the browser tooltip; the city also displays a highlighted weekday, date, and contribution-count label.</sub>
 </p>
 
 <br/>
