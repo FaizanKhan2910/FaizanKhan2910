@@ -103,17 +103,19 @@ def render(weeks):
         contribution_label = "contribution" if n == 1 else "contributions"
         readable_date = date.fromisoformat(day).strftime("%B %d, %Y")
         tooltip = f"{day_name}, {readable_date}: {n} {contribution_label}"
+        tip = (f'<text class="tip" x="860" y="105" text-anchor="end" font-size="16" '
+               f'font-weight="700" fill="#f8fafc">{tooltip}</text>')
         if not n:
             k = .82
             shape = poly([(x, y-TH*k), (x+TW*k, y), (x, y+TH*k), (x-TW*k, y)], "#94a3b8",
                          'fill-opacity=".08" stroke="#cbd5e1" stroke-opacity=".16" stroke-width=".5"')
-            body += f'<g class="day" tabindex="0" role="img" aria-label="{tooltip}"><title>{tooltip}</title>{shape}</g>'
+            body += f'<g class="day" tabindex="0" role="img" aria-label="{tooltip}"><title>{tooltip}</title>{shape}{tip}</g>'
             continue
         ratio = math.sqrt(n / peak)          # sqrt keeps small days visible
         lvl = min(3, int(ratio * 4))
         body += (f'<g class="b day" tabindex="0" role="img" aria-label="{tooltip}" '
                  f'style="animation-delay:{(wi+wd)*.022:.2f}s">'
-                 f'<title>{tooltip}</title>{tower(x, y, 6 + ratio * MAX_H, lvl)}</g>')
+                 f'<title>{tooltip}</title>{tower(x, y, 6 + ratio * MAX_H, lvl)}{tip}</g>')
 
     total, cur, longest = stats(weeks)
     panel = ""
@@ -132,6 +134,8 @@ def render(weeks):
 <style>
 .b{{animation:rise .9s cubic-bezier(.2,.8,.2,1) backwards}}
 .day{{cursor:help}}
+.tip{{opacity:0;pointer-events:none}}
+.day:hover .tip,.day:focus .tip{{opacity:1}}
 .day:hover,.day:focus{{filter:brightness(1.3)}}
 @keyframes rise{{from{{opacity:0;transform:translateY(-28px)}}}}
 @media (prefers-reduced-motion:reduce){{.b{{animation:none}}}}
