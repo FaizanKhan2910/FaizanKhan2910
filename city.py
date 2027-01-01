@@ -17,7 +17,7 @@ def fetch():
     if "errors" in data:
         sys.exit(data["errors"])
     cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
-    return [[(d["weekday"], d["contributionCount"]) for d in w["contributionDays"]]
+    return [[(d["date"], d["weekday"], d["contributionCount"]) for d in w["contributionDays"]]
             for w in cal["weeks"]]
 
 def demo():
@@ -28,11 +28,11 @@ def demo():
         d = start + timedelta(i)
         wd = (d.weekday() + 1) % 7
         n = 0 if random.random() < .3 else int(random.expovariate(1 / 4)) + 1
-        weeks.setdefault((i + (start.weekday() + 1) % 7) // 7, []).append((wd, n))
+        weeks.setdefault((i + (start.weekday() + 1) % 7) // 7, []).append((d.isoformat(), wd, n))
     return list(weeks.values())
 
 def stats(weeks):
-    counts = [n for w in weeks for _, n in w]
+    counts = [n for w in weeks for _, _, n in w]
     longest = run = 0
     for n in counts:
         run = run + 1 if n else 0
@@ -69,9 +69,9 @@ def tower(x, y, h, lvl):
     return s
 
 def render(weeks):
-    peak = max((n for w in weeks for _, n in w), default=1) or 1
-    cells = sorted(((wi, wd, n) for wi, w in enumerate(weeks) for wd, n in w),
-                   key=lambda c: (c[0] + c[1], c[0]))
+    peak = max((n for w in weeks for _, _, n in w), default=1) or 1
+    cells = sorted(((wi, d, wd, n) for wi, w in enumerate(weeks) for d, wd, n in w),
+                   key=lambda c: (c[0] + c[2], c[0]))
     pos = lambda w, d: (OX + (w - d) * TW, OY + (w + d) * TH)
     # level: top, left, right
     colors = [("#7dd3fc", "#2563eb", "#1e3a8a"), ("#a5b4fc", "#4f46e5", "#312e81"),
@@ -96,17 +96,21 @@ def render(weeks):
             + poly([A, B, C, D], "#a5b4fc", f'fill-opacity=".09" {edge}'))
 
     body = ""
-    for wi, wd, n in cells:
+    for wi, day, wd, n in cells:
         x, y = pos(wi, wd)
+        weekday = date.fromisoformat(day).strftime("%A")
+        readable_date = date.fromisoformat(day).strftime("%B %d, %Y")
+        tooltip = f"{weekday}, {readable_date}: {n} contribution" + ("" if n == 1 else "s")
         if not n:
             k = .82
-            body += poly([(x, y-TH*k), (x+TW*k, y), (x, y+TH*k), (x-TW*k, y)], "#94a3b8",
+            shape = poly([(x, y-TH*k), (x+TW*k, y), (x, y+TH*k), (x-TW*k, y)], "#94a3b8",
                          'fill-opacity=".08" stroke="#cbd5e1" stroke-opacity=".16" stroke-width=".5"')
+            body += f'<g class="b" style="animation-delay:{(wi+wd)*.022:.2f}s">{shape}<title>{tooltip}</title></g>'
             continue
         ratio = math.sqrt(n / peak)          # sqrt keeps small days visible
         lvl = min(3, int(ratio * 4))
         body += (f'<g class="b" style="animation-delay:{(wi+wd)*.022:.2f}s">'
-                 f'{tower(x, y, 6 + ratio * MAX_H, lvl)}</g>')
+                 f'{tower(x, y, 6 + ratio * MAX_H, lvl)}<title>{tooltip}</title></g>')
 
     total, cur, longest = stats(weeks)
     panel = ""
@@ -130,7 +134,7 @@ def render(weeks):
 <rect width="{W}" height="{H}" rx="18" fill="#03040a"/>
 <ellipse cx="470" cy="400" rx="430" ry="190" fill="url(#glow)"/>
 <text x="40" y="52" font-size="24" font-weight="700" fill="#f8fafc">{USER}’s commit city</text>
-<text x="40" y="74" font-size="13" fill="#94a3b8">Every tower is a day. Taller means more contributions.</text>
+<text x="40" y="74" font-size="13" fill="#94a3b8">Every tower is a day. Taller means more contributions. Hover a building for its day and count.</text>
 {base}{body}{panel}
 </svg>'''
 
