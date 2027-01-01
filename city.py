@@ -17,7 +17,7 @@ def fetch():
     if "errors" in data:
         sys.exit(data["errors"])
     cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
-    return [[(d["weekday"], d["contributionCount"]) for d in w["contributionDays"]]
+    return [[(d["weekday"], d["contributionCount"], d["date"]) for d in w["contributionDays"]]
             for w in cal["weeks"]]
 
 def demo():
@@ -28,11 +28,11 @@ def demo():
         d = start + timedelta(i)
         wd = (d.weekday() + 1) % 7
         n = 0 if random.random() < .3 else int(random.expovariate(1 / 4)) + 1
-        weeks.setdefault((i + (start.weekday() + 1) % 7) // 7, []).append((wd, n))
+        weeks.setdefault((i + (start.weekday() + 1) % 7) // 7, []).append((wd, n, d.isoformat()))
     return list(weeks.values())
 
 def stats(weeks):
-    counts = [n for w in weeks for _, n in w]
+    counts = [n for w in weeks for _, n, _ in w]
     longest = run = 0
     for n in counts:
         run = run + 1 if n else 0
@@ -70,7 +70,7 @@ def tower(x, y, h, lvl):
 
 def render(weeks):
     peak = max((n for w in weeks for _, n in w), default=1) or 1
-    cells = sorted(((wi, wd, n) for wi, w in enumerate(weeks) for wd, n in w),
+    cells = sorted(((wi, wd, n, day) for wi, w in enumerate(weeks) for wd, n, day in w),
                    key=lambda c: (c[0] + c[1], c[0]))
     pos = lambda w, d: (OX + (w - d) * TW, OY + (w + d) * TH)
     # level: top, left, right
@@ -96,17 +96,23 @@ def render(weeks):
             + poly([A, B, C, D], "#a5b4fc", f'fill-opacity=".09" {edge}'))
 
     body = ""
-    for wi, wd, n in cells:
+    day_names = ("Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday")
+    for wi, wd, n, day in cells:
         x, y = pos(wi, wd)
+        day_name = day_names[wd]
+        contribution_label = "contribution" if n == 1 else "contributions"
+        tooltip = f"{day_name}, {day} — {n} {contribution_label}"
         if not n:
             k = .82
-            body += poly([(x, y-TH*k), (x+TW*k, y), (x, y+TH*k), (x-TW*k, y)], "#94a3b8",
+            shape = poly([(x, y-TH*k), (x+TW*k, y), (x, y+TH*k), (x-TW*k, y)], "#94a3b8",
                          'fill-opacity=".08" stroke="#cbd5e1" stroke-opacity=".16" stroke-width=".5"')
+            body += f'<g class="day" tabindex="0" role="img" aria-label="{tooltip}"><title>{tooltip}</title>{shape}</g>'
             continue
         ratio = math.sqrt(n / peak)          # sqrt keeps small days visible
         lvl = min(3, int(ratio * 4))
-        body += (f'<g class="b" style="animation-delay:{(wi+wd)*.022:.2f}s">'
-                 f'{tower(x, y, 6 + ratio * MAX_H, lvl)}</g>')
+        body += (f'<g class="b day" tabindex="0" role="img" aria-label="{tooltip}" '
+                 f'style="animation-delay:{(wi+wd)*.022:.2f}s">'
+                 f'<title>{tooltip}</title>{tower(x, y, 6 + ratio * MAX_H, lvl)}</g>')
 
     total, cur, longest = stats(weeks)
     panel = ""
@@ -124,6 +130,8 @@ def render(weeks):
 <radialGradient id="glow"><stop stop-color="#7c3aed" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient></defs>
 <style>
 .b{{animation:rise .9s cubic-bezier(.2,.8,.2,1) backwards}}
+.day{{cursor:help}}
+.day:hover,.day:focus{{filter:brightness(1.3)}}
 @keyframes rise{{from{{opacity:0;transform:translateY(-28px)}}}}
 @media (prefers-reduced-motion:reduce){{.b{{animation:none}}}}
 </style>
