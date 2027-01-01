@@ -101,7 +101,8 @@ def render(weeks):
         x, y = pos(wi, wd)
         day_name = day_names[wd]
         contribution_label = "contribution" if n == 1 else "contributions"
-        tooltip = f"{day_name}, {day} — {n} {contribution_label}"
+        readable_date = date.fromisoformat(day).strftime("%B %d, %Y")
+        tooltip = f"{day_name}, {readable_date}: {n} {contribution_label}"
         if not n:
             k = .82
             shape = poly([(x, y-TH*k), (x+TW*k, y), (x, y+TH*k), (x-TW*k, y)], "#94a3b8",
@@ -138,7 +139,7 @@ def render(weeks):
 <rect width="{W}" height="{H}" rx="18" fill="#03040a"/>
 <ellipse cx="470" cy="400" rx="430" ry="190" fill="url(#glow)"/>
 <text x="40" y="52" font-size="24" font-weight="700" fill="#f8fafc">{USER}’s commit city</text>
-<text x="40" y="74" font-size="13" fill="#94a3b8">Every tower is a day. Taller means more contributions.</text>
+<text x="40" y="74" font-size="13" fill="#94a3b8">Every tower is a day. Taller means more contributions. Hover a building for its day and count.</text>
 {base}{body}{panel}
 </svg>'''
 
