@@ -45,25 +45,27 @@ def stats(weeks):
         cur += 1
     return sum(counts), cur, longest
 
-def poly(pts, fill, extra=""):
+def poly(pts, fill, extra="", tooltip=None):
     p = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
-    return f'<polygon points="{p}" fill="{fill}" {extra}/>'
+    title = f"<title>{tooltip}</title>" if tooltip else ""
+    return f'<polygon points="{p}" fill="{fill}" {extra}>{title}</polygon>'
 
-def tower(x, y, h, lvl):
+def tower(x, y, h, lvl, tooltip=None):
     k = .82                                  # gap between buildings
     a, b = TW * k, TH * k
     top = [(x, y-b-h), (x+a, y-h), (x, y+b-h), (x-a, y-h)]
     left = [(x-a, y-h), (x, y+b-h), (x, y+b), (x-a, y)]
     right = [(x, y+b-h), (x+a, y-h), (x+a, y), (x, y+b)]
     edge = 'stroke="#fff" stroke-opacity=".35" stroke-width=".5"'
-    s = poly(left, f"url(#l{lvl})", edge) + poly(right, f"url(#r{lvl})", edge)
+    s = (poly(left, f"url(#l{lvl})", edge, tooltip)
+         + poly(right, f"url(#r{lvl})", edge, tooltip))
     z = 8
     while z < h - 4:                         # lit floors
         s += (f'<path d="M{x-a+2:.1f} {y-z+1:.1f}L{x-1.5:.1f} {y+b-z-1:.1f}'
               f'M{x+1.5:.1f} {y+b-z-1:.1f}L{x+a-2:.1f} {y-z+1:.1f}" '
               f'stroke="#e8f4ff" stroke-opacity=".28" stroke-width="1.6" stroke-dasharray="3 1.5"/>')
         z += 8
-    s += poly(top, f"url(#t{lvl})", 'stroke="#fff" stroke-opacity=".75" stroke-width=".7"')
+    s += poly(top, f"url(#t{lvl})", 'stroke="#fff" stroke-opacity=".75" stroke-width=".7"', tooltip)
     # reflection streak on the glass
     s += f'<path d="M{x-a*.65:.1f} {y-h+b*.55:.1f}v{h*.75:.1f}" stroke="#fff" stroke-opacity=".3"/>'
     return s
@@ -103,19 +105,22 @@ def render(weeks):
         contribution_label = "contribution" if n == 1 else "contributions"
         readable_date = date.fromisoformat(day).strftime("%B %d, %Y")
         tooltip = f"{day_name}, {readable_date}: {n} {contribution_label}"
-        tip = (f'<text class="tip" x="860" y="105" text-anchor="end" font-size="16" '
-               f'font-weight="700" fill="#f8fafc">{tooltip}</text>')
+        tip = (f'<g class="tip" aria-hidden="true">'
+               f'<rect x="430" y="82" width="430" height="40" rx="9" '
+               f'fill="#0b1220" fill-opacity=".96" stroke="#7dd3fc" stroke-opacity=".8"/>'
+               f'<text x="645" y="107" text-anchor="middle" font-size="14" '
+               f'font-weight="700" fill="#f8fafc">{tooltip}</text></g>')
         if not n:
             k = .82
             shape = poly([(x, y-TH*k), (x+TW*k, y), (x, y+TH*k), (x-TW*k, y)], "#94a3b8",
-                         'fill-opacity=".08" stroke="#cbd5e1" stroke-opacity=".16" stroke-width=".5"')
-            body += f'<g class="day" tabindex="0" role="img" aria-label="{tooltip}"><title>{tooltip}</title>{shape}{tip}</g>'
+                         'fill-opacity=".08" stroke="#cbd5e1" stroke-opacity=".16" stroke-width=".5"', tooltip)
+            body += f'<g class="day" pointer-events="all" tabindex="0" role="img" aria-label="{tooltip}"><title>{tooltip}</title>{shape}{tip}</g>'
             continue
         ratio = math.sqrt(n / peak)          # sqrt keeps small days visible
         lvl = min(3, int(ratio * 4))
-        body += (f'<g class="b day" tabindex="0" role="img" aria-label="{tooltip}" '
+        body += (f'<g class="b day" pointer-events="all" tabindex="0" role="img" aria-label="{tooltip}" '
                  f'style="animation-delay:{(wi+wd)*.022:.2f}s">'
-                 f'<title>{tooltip}</title>{tower(x, y, 6 + ratio * MAX_H, lvl)}{tip}</g>')
+                 f'<title>{tooltip}</title>{tower(x, y, 6 + ratio * MAX_H, lvl, tooltip)}{tip}</g>')
 
     total, cur, longest = stats(weeks)
     panel = ""
@@ -133,9 +138,9 @@ def render(weeks):
 <radialGradient id="glow"><stop stop-color="#7c3aed" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient></defs>
 <style>
 .b{{animation:rise .9s cubic-bezier(.2,.8,.2,1) backwards}}
-.day{{cursor:help}}
-.tip{{opacity:0;pointer-events:none}}
-.day:hover .tip,.day:focus .tip{{opacity:1}}
+.day{{cursor:help;pointer-events:all}}
+.tip{{opacity:0;visibility:hidden;pointer-events:none}}
+.day:hover > .tip,.day:focus > .tip{{opacity:1;visibility:visible}}
 .day:hover,.day:focus{{filter:brightness(1.3)}}
 @keyframes rise{{from{{opacity:0;transform:translateY(-28px)}}}}
 @media (prefers-reduced-motion:reduce){{.b{{animation:none}}}}
