@@ -153,7 +153,15 @@ More: <b>Nexus Authentication</b> (<a href="https://code-jss.vercel.app">live</a
 
 
 <p align="center">
-  <img src="./assets/city.svg" width="100%" alt="3D city of my GitHub contributions" />
+  <a href="https://raw.githubusercontent.com/FaizanKhan2910/FaizanKhan2910/main/assets/city.svg" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/city.svg" width="100%" alt="3D city of my GitHub contributions — open the interactive SVG to hover over each day" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/FaizanKhan2910/FaizanKhan2910/main/assets/city.svg" target="_blank" rel="noopener noreferrer">↗ Open interactive contribution city</a>
+  <br/>
+  <sub>GitHub displays README images as static previews. Open the SVG itself, then hover any day tile to see its weekday, date, and contribution count.</sub>
 </p>
 
 <br/>
