@@ -69,7 +69,7 @@ def tower(x, y, h, lvl):
     return s
 
 def render(weeks):
-    peak = max((n for w in weeks for _, n in w), default=1) or 1
+    peak = max((n for w in weeks for _, n, _ in w), default=1) or 1
     cells = sorted(((wi, wd, n, day) for wi, w in enumerate(weeks) for wd, n, day in w),
                    key=lambda c: (c[0] + c[1], c[0]))
     pos = lambda w, d: (OX + (w - d) * TW, OY + (w + d) * TH)
