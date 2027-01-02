@@ -153,15 +153,15 @@ More: <b>Nexus Authentication</b> (<a href="https://code-jss.vercel.app">live</a
 
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/FaizanKhan2910/FaizanKhan2910/main/assets/city.svg" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/city.svg" width="100%" alt="3D city of my GitHub contributions — open the interactive SVG to hover over each day" />
+  <a href="https://faizankhan2910.github.io/FaizanKhan2910/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/city.svg" width="100%" alt="3D city of my GitHub contributions — open the interactive city to hover over each day" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/FaizanKhan2910/FaizanKhan2910/main/assets/city.svg" target="_blank" rel="noopener noreferrer">↗ Open interactive contribution city</a>
+  <a href="https://faizankhan2910.github.io/FaizanKhan2910/" target="_blank" rel="noopener noreferrer">↗ Open interactive contribution city — hover over any building</a>
   <br/>
-  <sub>Open the SVG itself in a new tab. Hover any painted building face to see the browser tooltip; the city also displays a highlighted weekday, date, and contribution-count label.</sub>
+  <sub>The preview above is static in GitHub README. Open the interactive city page to hover over each building and see its weekday, date, and contribution count.</sub>
 </p>
 
 <br/>
