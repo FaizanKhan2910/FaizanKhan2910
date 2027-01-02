@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#03040a">
+  <title>Faizan Khan — Interactive Contribution City</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; padding: 24px; color: #f8fafc; background: #03040a; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    main { width: min(1100px, 100%); margin: 0 auto; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+    h1 { margin: 0; font-size: clamp(1.25rem, 3vw, 1.8rem); }
+    p { color: #94a3b8; margin: 8px 0 0; }
+    a { color: #7dd3fc; }
+    .frame { overflow: hidden; border: 1px solid #334155; border-radius: 16px; background: #03040a; }
+    iframe { display: block; width: 100%; height: min(72vw, 760px); min-height: 460px; border: 0; }
+    footer { margin-top: 14px; text-align: center; color: #94a3b8; font-size: .85rem; }
+    @media (max-width: 600px) { body { padding: 12px; } iframe { min-height: 390px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Faizan Khan’s GitHub Contribution City</h1>
+        <p>Hover over any building to reveal its weekday, date and contribution count.</p>
+      </div>
+      <a href="https://github.com/FaizanKhan2910/FaizanKhan2910">Back to GitHub profile ↗</a>
+    </header>
+    <div class="frame">
+      <!-- Loading the SVG as a document (not an img) preserves its internal hover behavior. -->
+      <iframe src="./city.svg" title="Interactive GitHub contribution city"></iframe>
+    </div>
+    <footer>The city is regenerated from the contribution data by GitHub Actions.</footer>
+  </main>
+</body>
+</html>
